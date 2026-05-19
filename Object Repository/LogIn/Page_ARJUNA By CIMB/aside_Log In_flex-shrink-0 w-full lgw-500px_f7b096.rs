@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>aside_Log In_flex-shrink-0 w-full lgw-500px_f7b096</name>
+   <tag></tag>
+   <elementGuidId>07f2ed24-9e97-43bd-853b-53e9e6843864</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/main/aside</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=complementary</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>aside</value>
+      <webElementGuid>9828c0a0-009f-40bf-a0cd-85cadeb4982f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex-shrink-0 w-full lg:w-[500px] lg:h-full flex flex-col items-center justify-center lg:gap-6 py-6 lg:py-0 bg-white</value>
+      <webElementGuid>cf894e32-bf4e-4d13-89e5-3b70c927cba9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/main[@class=&quot;relative w-full h-screen flex flex-col lg:flex-row items-start bg-[#FCF5F5] overflow-hidden&quot;]/aside[@class=&quot;flex-shrink-0 w-full lg:w-[500px] lg:h-full flex flex-col items-center justify-center lg:gap-6 py-6 lg:py-0 bg-white&quot;]</value>
+      <webElementGuid>3d60a346-7476-491a-8107-b7ea6b661642</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/main/aside</value>
+      <webElementGuid>6c8c668f-feb3-41db-a00d-a16ee23230fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Log In'])[1]/preceding::aside[1]</value>
+      <webElementGuid>67413a8d-230b-4a15-973e-40f10c1f0e52</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Username'])[1]/preceding::aside[1]</value>
+      <webElementGuid>7c3650e9-e373-4d76-92bb-ca7fe14f0951</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//aside</value>
+      <webElementGuid>26bde5eb-1dd4-4902-8b0e-cb80a280458a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

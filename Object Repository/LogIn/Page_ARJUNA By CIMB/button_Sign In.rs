@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Sign In</name>
+   <tag></tag>
+   <elementGuidId>a037b4d5-b032-42e9-9fe5-b87129c7b01b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='submit']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Sign In&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>994f8725-b880-4298-ab68-38754c2ed06b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>138f92c0-b4ea-4119-8dc2-a6796de58887</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center justify-center rounded-lg border font-bold focus-visible:outline-none focus-visible:ring-2 disabled:cursor-not-allowed transition ease-out duration-200 text-neutral-text bg-primary-500 hover:bg-primary-600 border-primary-500 focus-visible:ring-primary-100 focus-visible:bg-primary-600 disabled:bg-neutral-tertiary disabled:border-neutral-tertiary text-xs py-1.5 px-4 gap-2</value>
+      <webElementGuid>d503daa5-7e8b-48b9-88c9-ad202c217d7c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Sign In</value>
+      <webElementGuid>e49967b4-865f-4034-9319-06394b3c8a79</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/main[@class=&quot;relative w-full h-screen flex flex-col lg:flex-row items-start bg-[#FCF5F5] overflow-hidden&quot;]/section[@class=&quot;relative flex-1 flex items-center justify-center self-stretch px-6 lg:px-6 overflow-hidden&quot;]/div[@class=&quot;relative w-full md:w-auto z-[1] flex flex-col gap-4 md:gap-6&quot;]/form[@class=&quot;w-full md:w-[380px] flex flex-col gap-6&quot;]/button[@class=&quot;inline-flex items-center justify-center rounded-lg border font-bold focus-visible:outline-none focus-visible:ring-2 disabled:cursor-not-allowed transition ease-out duration-200 text-neutral-text bg-primary-500 hover:bg-primary-600 border-primary-500 focus-visible:ring-primary-100 focus-visible:bg-primary-600 disabled:bg-neutral-tertiary disabled:border-neutral-tertiary text-xs py-1.5 px-4 gap-2&quot;]</value>
+      <webElementGuid>53f368f0-9f36-4863-b0fe-ba85a80b0446</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@type='submit']</value>
+      <webElementGuid>e581bf82-e930-4750-944a-4546d78ebefc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/main/section/div/form/button</value>
+      <webElementGuid>dbfa22b0-7152-4326-9881-8b569507150d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Password'])[1]/following::button[1]</value>
+      <webElementGuid>820fb3e4-a286-4be8-b7c0-104be475faf3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Username'])[1]/following::button[1]</value>
+      <webElementGuid>5d684506-fcbe-4fa8-9f60-c2f02862f817</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Privacy Notice'])[1]/preceding::button[1]</value>
+      <webElementGuid>88771b95-b28a-4181-8121-5ad3e9fbe1ec</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Sign In']/parent::*</value>
+      <webElementGuid>4a44951c-8431-474a-947c-6a5f445758d8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button</value>
+      <webElementGuid>90fb8d9f-b3f6-4072-940c-603db7e7a976</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and (text() = 'Sign In' or . = 'Sign In')]</value>
+      <webElementGuid>7a312155-4006-4e45-a3ea-ebb4939ec827</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
